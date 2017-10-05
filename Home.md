@@ -23,8 +23,13 @@ The mobile view for the registration page is as follows:
 
 ![](https://github.com/dsantosh1111/CS5551_SANTOSHGANDHIDIDDI_LAB6/blob/master/documentation/registermobile1.PNG?raw=true)
 
-3)The main page consists of the 
+3)The main page consists of the search button which consists of the text to speech api which can convert the words typed in search box by the user into text in English language.A successful login into the system either by loin credentials or google oauth login will bring the user to this application. The Screen of the text to speech api in the main Page of the Application can be as follows.
 
+![](https://github.com/dsantosh1111/CS5551_SANTOSHGANDHIDIDDI_LAB6/blob/master/documentation/Screenshot%20(159).png?raw=true)
+
+and the mobile view would be as follows:
+
+![](https://github.com/dsantosh1111/CS5551_SANTOSHGANDHIDIDDI_LAB6/blob/master/documentation/TEXTTOSPEECH.JPG?raw=true)
 
 UNIT TEST CASES OF THE APPLICATION:
 ![](https://github.com/dsantosh1111/CS5551_SANTOSHGANDHIDIDDI_LAB6/blob/master/documentation/testcases.PNG?raw=true)
